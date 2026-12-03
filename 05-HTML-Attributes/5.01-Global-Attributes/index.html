@@ -4,11 +4,64 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>HTML Global Attributes</title>
+        <style>
+            #header {
+                display: inline-block;
+                justify-content: center;
+                align-items: center;
+                background-color: red;
+                color: white;
+                text-align: center;
+                padding: 20px;
+            }
+            p {
+                font-family: lorem, sans-serif;
+            }
+            .p-two {
+                color: black;
+            }
+            .same-p {
+                background-color: rgb(109, 109, 109);
+                color: greenyellow;
+                box-shadow: inset 0 5px 10px #000000;
+            }
+        </style>
     </head>
     <body>
         
-        <div id="header">
-            
+        <div id="header" tabindex="1">
+            <h1>Hello, World!</h1>
+            <P class="same-p">
+                lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </P>
+            <p class="p-two" dir="rtl">
+                lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+            <p class="same-p">
+                lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+        </div>
+
+        <div style="background-color: rgb(109, 109, 109); color: greenyellow; box-shadow: inset 0 5px 10px #000000; padding: 20px; margin-top: 20px;">
+            <h2>Second Testing</h2>
+        </div>
+
+        <button title="Save File" style="background-color: #007bff; color: white; border: none; padding: 10px 20px; margin-top: 20px;">
+            Save
+        </button>
+
+        <p hidden>
+            hidden text
+        </p>
+
+        <img src="image.jpg" alt="Image" draggable="true">
+
+        <p contenteditable="true">
+            Edit Me
+        </p>
+
+        <div data-id="101" data-name="JS">
+            Hello, World!
         </div>
 
     </body>
