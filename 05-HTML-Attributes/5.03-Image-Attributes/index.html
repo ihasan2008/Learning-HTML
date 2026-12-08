@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        
+        <!-- Meta Tags -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>HTML Image Attributes</title>
+
+    </head>
+    <body>
+
+        <img src="logo.png" alt="Logo image" width="500" height="500" loading="lazy" decoding="async">
+
+        <img src="logo.png" alt="Logo image" width="500" height="500" loading="eager" decoding="sync">
+
+        <img src="fakeLogo.png" alt="Logo image">
+
+        <!-- <img src="small.jpg" srcset=" small.jpg 480w, medium.jpg 800w, large.jpg 1200w"> -->
+
+        <img src="photo.jpg"
+            srcset="
+                small.jpg 480w,
+                large.jpg 1000w"
+            sizes="
+                (max-width:600px) 100vw,
+                600px"
+        >
+
+    </body>
+</html>
