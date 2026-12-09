@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+    <head>
+
+        <!-- Meta Tags -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Title -->
+        <title>HTML Form Attributes</title>
+
+    </head>
+    <body>
+
+        <form action="url" method="get" target="_blank" autocomplete="on" novalidate>
+            <input 
+                type="text" 
+                name="search" 
+                value="GitHub" 
+                placeholder="Search..." 
+                required minlength="3" 
+                maxlength="20" 
+                pattern="[A-Za-z0-9]+" 
+                autofocus>
+        </form>
+        <hr>
+        <form action="url" method="post" target="_self">
+
+            <label for="fullName">Full Name :</label>
+            <br>
+            <input type="text" name="fullName" id="fullName" placeholder="Enter your full name" required>
+
+            <br>
+
+            <label for="email">Email :</label>
+            <br>
+            <input type="email" name="email" id="email" placeholder="Enter your email" required>
+
+            <br>
+
+            <label for="password">Password :</label>
+            <br>
+            <input type="password" name="password" id="password" placeholder="Enter your password" required>
+
+            <br>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </body>
+</html>
