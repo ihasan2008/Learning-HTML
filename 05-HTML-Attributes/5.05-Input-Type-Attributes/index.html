@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Input Type Attributes</title>
+</head>
+<body>
+    
+    <form>
+
+        <label for="text">Full Name :</label>
+        <input type="text" id="text" name="FullName" placeholder="Enter your full name" required>
+
+        <br>
+
+        <label for="password">Password :</label>
+        <input type="password" id="password" name="Password" placeholder="Enter your password" required>
+
+        <br>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="Email" placeholder="Enter your email" required>
+
+        <br>
+
+        <label for="number">Age :</label>
+        <input type="number" min="2" max="50" id="number" name="Age" placeholder="Enter your age" required>
+
+        <br>
+
+        <p>Gender :</p>
+        <input type="radio" id="radio" name="Gender" value="Male" required>
+        <label for="radio">Male</label>
+        <input type="radio" id="radio" name="Gender" value="Female" required>
+        <label for="radio">Female</label>
+        <input type="radio" id="radio" name="Gender" value="Other" required>
+        <label for="radio">Other</label>
+
+        <br>
+
+        <label for="checkbox">Subscribe to newsletter :</label>
+        <input type="checkbox" id="checkbox" name="Subscribe" value="Yes">
+
+        <br>
+
+        <label for="file">Upload your profile picture :</label>
+        <input type="file" id="file" name="ProfilePicture" accept="image/*">
+
+        <br>
+
+        <label for="date">Date of Birth :</label>
+        <input type="date" id="date" name="DateOfBirth" required>
+
+        <br>
+
+        <input type="submit" value="Submit">
+
+        <input type="reset" value="Reset">
+
+        <br>
+
+        <input type="button" value="Click Me" onclick="alert('Button Clicked!')">
+
+        <br>
+
+        <label for="range">Select a value :</label>
+        <input type="range" id="range" name="Range" min="1" max="100">
+
+        <br>
+
+        <label for="color">Choose a color :</label>
+        <input type="color" id="color" name="Color">
+
+    </form>
+
+</body>
+</html>
