@@ -1,4 +1,4 @@
-# HTML Content
+Topic 06 — HTML Content
 
 ## 1. HTML Content কী?
 
@@ -173,3 +173,11 @@ HTML Content লেখার সময় কিছু নিয়ম অনু
 - Copyright Information
 
 এই সব Content একত্রে একটি সম্পূর্ণ এবং ব্যবহারযোগ্য Web Page তৈরি করে।
+
+---
+
+## References
+
+- [MDN — Content Categories](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories)
+- [MDN — Structuring Content](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)
+- [MDN — HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements)
