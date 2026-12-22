@@ -132,3 +132,13 @@ Advanced HTML শেখার পর নিচের বিষয়গুলো
 ## সারসংক্ষেপ
 
 Advanced HTML হলো HTML-এর আধুনিক ও উন্নত অংশ, যেখানে Semantic HTML, Entity, Emoji, Character Encoding, Iframe, Canvas, SVG, Drag & Drop, Geolocation, Web Storage, Accessibility, SEO এবং অন্যান্য গুরুত্বপূর্ণ বিষয় শেখানো হয়। এগুলো শেখার মাধ্যমে আরও Professional, Modern এবং User-Friendly Website তৈরি করা সম্ভব হয়। এরপর CSS এবং JavaScript শেখার মাধ্যমে পূর্ণাঙ্গ Frontend Development শুরু করা যায়।
+
+---
+
+## References
+
+- [MDN — HTML Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference)
+- [MDN — Accessibility](https://developer.mozilla.org/en-US/docs/Web/Accessibility)
+- [MDN — HTML Forms](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms)
+- [WHATWG — HTML Standard](https://html.spec.whatwg.org/multipage/)
+- [W3C — WAI Tutorials](https://www.w3.org/WAI/tutorials/)
