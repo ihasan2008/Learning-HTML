@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HTML Advanced Examples</title>
+    </head>
+    <body>
+        
+        <!-- Native Modal Dialog -->
+        <dialog id="confirmDialog">
+            <form method="dialog">
+                <h3>Confirm Action</h3>
+                <p>Are you sure you want to proceed?</p>
+                <button value="cancel">Cancel</button>
+                <button value="confirm">Confirm</button>
+            </form>
+        </dialog>
+
+        <button onclick="document.getElementById('confirmDialog').showModal()">Open Modal</button>
+
+        <!-- Declarative Popover (No JS required) -->
+        <button popovertarget="info-popover">Toggle Info</button>
+
+        <div id="info-popover" popover>
+            This popover closes automatically when you click outside or press Escape.
+        </div>
+
+        <svg viewBox="0 0 100 100" role="img" aria-labelledby="circle-title">
+            <title id="circle-title">Blue circle</title>
+            <circle cx="50" cy="50" r="35" fill="blue">
+            </circle>
+        </svg>
+
+        <canvas id="drawing" width="200" height="100">
+            A simple drawing area.
+        </canvas>
+
+    </body>
+</html>
