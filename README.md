@@ -4,18 +4,19 @@
 
 ## 📚 Table of Contents
 
-1. [HTML Basics](https://github.com/ihasan2008/Learning-HTML/blob/main/01-HTML-Basics/HTML-Basics.md)
-2. [HTML Document](https://github.com/ihasan2008/Learning-HTML/blob/main/02-HTML-Document/HTML-Document.md)
-3. [HTML Element](https://github.com/ihasan2008/Learning-HTML/blob/main/03-HTML-Element/HTML-Element.md)
-4. [HTML Tags](https://github.com/ihasan2008/Learning-HTML/blob/main/04-HTML-Tags/HTML-Tags.md)
-5. [HTML Attributes](https://github.com/ihasan2008/Learning-HTML/blob/main/05-HTML-Attributes/HTML-Attributes.md)
-6. [HTML Content](https://github.com/ihasan2008/Learning-HTML/blob/main/06-HTML-Content/HTML-Content.md)
-7. [HTML Comments](https://github.com/ihasan2008/Learning-HTML/blob/main/07-HTML-Comments/HTML-Comments.md)
-8. [Advanced HTML](https://github.com/ihasan2008/Learning-HTML/blob/main/08-Advanced-HTML/Advanced-HTML.md)
+01. [HTML Basics](https://github.com/ihasan2008/Learning-HTML/blob/main/01-HTML-Basics/HTML-Basics.md)
+02. [HTML Document](https://github.com/ihasan2008/Learning-HTML/blob/main/02-HTML-Document/HTML-Document.md)
+03. [HTML Element](https://github.com/ihasan2008/Learning-HTML/blob/main/03-HTML-Element/HTML-Element.md)
+04. [HTML Tags](https://github.com/ihasan2008/Learning-HTML/blob/main/04-HTML-Tags/HTML-Tags.md)
+05. [HTML Attributes](https://github.com/ihasan2008/Learning-HTML/blob/main/05-HTML-Attributes/HTML-Attributes.md)
+06. [HTML Content](https://github.com/ihasan2008/Learning-HTML/blob/main/06-HTML-Content/HTML-Content.md)
+07. [HTML Comments](https://github.com/ihasan2008/Learning-HTML/blob/main/07-HTML-Comments/HTML-Comments.md)
+08. [Advanced HTML](https://github.com/ihasan2008/Learning-HTML/blob/main/08-Advanced-HTML/Advanced-HTML.md)
 
 ---
 
 ## Topic 01 — HTML Basics
+
 * [x] **1.1** What is HTML?
 * [x] **1.2** HyperText কী?
 * [x] **1.3** Markup Language কী?
@@ -38,6 +39,7 @@
 ---
 
 ## Topic 02 — HTML Document
+
 An HTML document defines the basic structure of a web page.
 
 ```html
@@ -65,6 +67,7 @@ An HTML document defines the basic structure of a web page.
 ---
 
 ## Topic 03 — HTML Element
+
 An HTML element generally consists of an opening tag, content, and a closing tag.
 
 ```html
@@ -272,6 +275,7 @@ These tags are listed for historical awareness. Avoid using them in modern HTML.
 ---
 
 ## Topic 05 — HTML Attributes
+
 Attributes provide additional information or configure the behavior of HTML elements.
 
 ## 5.1 Global Attributes
@@ -431,6 +435,7 @@ Attributes provide additional information or configure the behavior of HTML elem
 ---
 
 ## Topic 06 — HTML Content
+
 ## 6.1 HTML Content কী?
 
 ## 6.2 HTML Content Types
@@ -459,6 +464,7 @@ Attributes provide additional information or configure the behavior of HTML elem
 ---
 
 ## Topic 07 — HTML Comments
+
 * [x] **7.1** HTML Comment কী?
 * [x] **7.2** HTML Comment Syntax
 * [x] **7.3** Single Line Comment
@@ -486,6 +492,7 @@ Attributes provide additional information or configure the behavior of HTML elem
 ---
 
 ## Topic 08 — Advanced HTML
+
 * [x] Semantic HTML in depth
 * [x] Accessible HTML
 * [x] Advanced Forms and Validation
@@ -576,10 +583,6 @@ Attributes provide additional information or configure the behavior of HTML elem
 - Password, API key বা secret তথ্য HTML source code বা comment-এ রেখো না।
 - নতুন feature ব্যবহার করার আগে browser compatibility এবং accessibility পরীক্ষা করো।
 - HTML-এর বর্তমান standard হলো WHATWG HTML Living Standard; শুধু “HTML5” version-এ আটকে থেকো না।
-
-## Related Learning Repository
-
-- [Learning-CSS](https://github.com/ihasan2008/Learning-CSS) — HTML-এর পর CSS শেখার জন্য।
 
 ## 📌 Learning Progress
 
