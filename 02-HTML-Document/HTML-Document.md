@@ -1,4 +1,4 @@
-# > HTML Document
+Topic 02 — HTML Document
 
 একটি HTML Document হলো একটি Web Page-এর সম্পূর্ণ কাঠামো (Structure)। Browser এই Document পড়ে একটি Web Page তৈরি করে এবং ব্যবহারকারীর সামনে প্রদর্শন করে।
 
@@ -274,3 +274,12 @@ This is my first HTML page.
 ## সারসংক্ষেপ
 
 একটি HTML Document হলো একটি Web Page-এর মৌলিক কাঠামো। এতে `<!DOCTYPE html>` Browser-কে HTML5 সম্পর্কে জানায়, `<html>` পুরো Document ধারণ করে, `<head>` Metadata সংরক্ষণ করে, `<title>` Browser Tab-এর নাম নির্ধারণ করে এবং `<body>`-তে ব্যবহারকারীর জন্য দৃশ্যমান সব Content থাকে। HTML শেখার প্রথম ব্যবহারিক ধাপ হলো এই Document Structure ভালোভাবে বোঝা।
+
+---
+
+## References
+
+- [MDN — Basic HTML Syntax](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax)
+- [MDN — The Head Metadata](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Webpage_metadata)
+- [MDN — HTML Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference)
+- [WHATWG — Document Metadata](https://html.spec.whatwg.org/multipage/semantics.html#document-metadata)
