@@ -1,4 +1,4 @@
-Topic 05 — HTML Attributes
+# Topic 05 — HTML Attributes
 
 HTML Attribute হলো এমন একটি বৈশিষ্ট্য (Property), যা **HTML Element-এর অতিরিক্ত তথ্য (Additional Information)** প্রদান করে। Attribute ব্যবহার করে কোনো Element-এর আচরণ (Behavior), বৈশিষ্ট্য (Property), চেহারা (Appearance) অথবা কার্যপ্রণালী (Functionality) নিয়ন্ত্রণ করা যায়।
 
