@@ -1,4 +1,4 @@
-# HTML Element
+Topic 03 — HTML Element
 
 HTML Element হলো একটি Web Page-এর মৌলিক নির্মাণ উপাদান (Building Block)। একটি HTML Document অসংখ্য Element নিয়ে গঠিত। প্রতিটি Element Browser-কে জানায় কোনো Content কীভাবে প্রদর্শিত হবে।
 
@@ -315,3 +315,11 @@ Display Output
 ## সারসংক্ষেপ
 
 HTML Element হলো HTML Document-এর মৌলিক নির্মাণ উপাদান। একটি সাধারণ Element Opening Tag, Content এবং Closing Tag নিয়ে গঠিত। কিছু Element Empty (Void) হয় এবং Closing Tag ছাড়াই কাজ করে। আবার অনেক Element-এর ভিতরে অন্য Element থাকতে পারে, যাকে Nested Element বলা হয়। HTML Document-এর প্রতিটি অংশই মূলত বিভিন্ন Element-এর সমন্বয়ে তৈরি হয়, যা Browser পড়ে একটি সম্পূর্ণ Web Page প্রদর্শন করে।
+
+---
+
+## References
+
+- [MDN — HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements)
+- [MDN — Basic HTML Syntax](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax)
+- [WHATWG — HTML Syntax](https://html.spec.whatwg.org/multipage/syntax.html)
