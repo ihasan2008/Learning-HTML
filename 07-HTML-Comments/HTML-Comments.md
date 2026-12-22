@@ -1,4 +1,4 @@
-# HTML Comments
+Topic 07 — HTML Comments
 
 ## 1. HTML Comment কী?
 
@@ -431,3 +431,11 @@ HTML-এ Nested Comment সমর্থিত নয়।
 ## সারসংক্ষেপ
 
 HTML Comment হলো এমন একটি বিশেষ অংশ, যা Browser পড়ে কিন্তু Web Page-এ প্রদর্শন করে না। এটি Code-এর ব্যাখ্যা, Documentation, Reminder, Debugging এবং Team Collaboration-এর জন্য ব্যবহৃত হয়। HTML Comment `<!--` দিয়ে শুরু হয় এবং `-->` দিয়ে শেষ হয়। Single Line এবং Multi Line—উভয় ধরনের Comment ব্যবহার করা যায়। একটি পরিষ্কার, Maintainable এবং Professional HTML Project তৈরির জন্য Comment অত্যন্ত গুরুত্বপূর্ণ।
+
+---
+
+## References
+
+- [MDN — HTML Comments](https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Comments)
+- [MDN — HTML Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference)
+- [WHATWG — HTML Syntax](https://html.spec.whatwg.org/multipage/syntax.html)
