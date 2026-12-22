@@ -1,4 +1,4 @@
-# HTML Tags
+Topic 04 — HTML Tags
 
 HTML Tags হলো HTML-এর সবচেয়ে গুরুত্বপূর্ণ অংশ। একটি HTML Document বিভিন্ন ধরনের Tag-এর সমন্বয়ে তৈরি হয়। প্রতিটি Tag-এর নির্দিষ্ট একটি কাজ (Purpose) রয়েছে এবং Browser সেই কাজ অনুযায়ী Web Page প্রদর্শন করে।
 
@@ -4776,3 +4776,12 @@ Render Content
 ### সারসংক্ষেপ
 
 Deprecated Tags হলো HTML-এর পুরোনো Tag, যেগুলো HTML5-এ আর ব্যবহার করার পরামর্শ দেওয়া হয় না। এই অধ্যায়ে মোট **১১টি Deprecated Tag** আলোচনা করা হয়েছে—`<center>`, `<font>`, `<big>`, `<tt>`, `<strike>`, `<frameset>`, `<frame>`, `<noframes>`, `<acronym>`, `<applet>` এবং `<dir>`। আধুনিক Web Development-এ এগুলোর পরিবর্তে CSS, Semantic HTML এবং নতুন HTML5 Tag ব্যবহার করা হয়। একজন দক্ষ Web Developer-এর জন্য Deprecated Tags সম্পর্কে জানা গুরুত্বপূর্ণ, তবে নতুন Project-এ সবসময় আধুনিক এবং Standard HTML ব্যবহার করা উচিত।
+
+---
+
+## References
+
+- [MDN — HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements)
+- [MDN — HTML Element Index](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+- [WHATWG — HTML Elements](https://html.spec.whatwg.org/multipage/)
+- [W3C — HTML](https://www.w3.org/html/)
