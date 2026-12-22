@@ -9,8 +9,9 @@
         
         <form action="">
             <label for="cars">Choose a car:</label>
-            <select name="cars" id="cars" size="1" multiple>
-                <option value="volvo" selected>Volvo</option>
+            <select name="cars" id="cars" size="1" required multiple>
+                <option value="Select" disabled selected>Choose a car</option>
+                <option value="volvo">Volvo</option>
                 <option value="saab">Saab</option>
                 <option value="mercedes">Mercedes</option>
                 <option value="audi">Audi</option>
@@ -19,7 +20,7 @@
 
         <form action="">
             <label for="cars2">Choose a car:</label>
-            <select name="cars2" id="cars2" required size="1" disabled>
+            <select name="cars2" id="cars2" size="1" disabled>
                 <option value="volvo">Volvo</option>
                 <option value="saab">Saab</option>
                 <option value="mercedes">Mercedes</option>
