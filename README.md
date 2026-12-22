@@ -15,8 +15,7 @@
 
 ---
 
-# 1. HTML Basics
-
+## Topic 01 — HTML Basics
 * [x] **1.1** What is HTML?
 * [x] **1.2** HyperText কী?
 * [x] **1.3** Markup Language কী?
@@ -38,8 +37,7 @@
 
 ---
 
-# 2. HTML Document
-
+## Topic 02 — HTML Document
 An HTML document defines the basic structure of a web page.
 
 ```html
@@ -66,8 +64,7 @@ An HTML document defines the basic structure of a web page.
 
 ---
 
-# 3. HTML Element
-
+## Topic 03 — HTML Element
 An HTML element generally consists of an opening tag, content, and a closing tag.
 
 ```html
@@ -91,8 +88,7 @@ An HTML element generally consists of an opening tag, content, and a closing tag
 
 ---
 
-# 4. HTML Tags
-
+## Topic 04 — HTML Tags
 ## 4.1 Document Tags
 
 1. `<!DOCTYPE html>`
@@ -275,8 +271,7 @@ These tags are listed for historical awareness. Avoid using them in modern HTML.
 
 ---
 
-# 5. HTML Attributes
-
+## Topic 05 — HTML Attributes
 Attributes provide additional information or configure the behavior of HTML elements.
 
 ## 5.1 Global Attributes
@@ -435,8 +430,7 @@ Attributes provide additional information or configure the behavior of HTML elem
 
 ---
 
-# 6. HTML Content
-
+## Topic 06 — HTML Content
 ## 6.1 HTML Content কী?
 
 ## 6.2 HTML Content Types
@@ -464,8 +458,7 @@ Attributes provide additional information or configure the behavior of HTML elem
 
 ---
 
-# 7. HTML Comments
-
+## Topic 07 — HTML Comments
 * [x] **7.1** HTML Comment কী?
 * [x] **7.2** HTML Comment Syntax
 * [x] **7.3** Single Line Comment
@@ -492,8 +485,7 @@ Attributes provide additional information or configure the behavior of HTML elem
 
 ---
 
-# 8. Advanced HTML
-
+## Topic 08 — Advanced HTML
 * [x] Semantic HTML in depth
 * [x] Accessible HTML
 * [x] Advanced Forms and Validation
@@ -510,6 +502,84 @@ Attributes provide additional information or configure the behavior of HTML elem
 * [x] HTML Web Projects
 
 ---
+
+---
+
+## Learning Process
+
+প্রতিটি Topic শেখার সময় নিচের ধাপগুলো অনুসরণ করো:
+
+1. **Read:** Topic-এর ধারণা ও সংজ্ঞা পড়ো।
+2. **Understand:** কেন, কখন এবং কীভাবে ব্যবহার হয় তা বোঝো।
+3. **Write:** Example না দেখে নিজে HTML code লেখো।
+4. **Run:** Browser-এ file খুলে output দেখো।
+5. **Inspect:** Browser Developer Tools দিয়ে HTML structure পরীক্ষা করো।
+6. **Validate:** HTML Validator দিয়ে markup-এর সমস্যা খুঁজে বের করো।
+7. **Practice:** Practice task নিজে সমাধান করো।
+8. **Build:** একাধিক concept ব্যবহার করে ছোট website তৈরি করো।
+
+## Required Tools
+
+- [Visual Studio Code](https://code.visualstudio.com/) — HTML লেখার জন্য code editor।
+- [Google Chrome](https://www.google.com/chrome/) — Browser ও Developer Tools।
+- [Mozilla Firefox](https://www.mozilla.org/firefox/) — Alternative browser ও Developer Tools।
+- [CodePen](https://codepen.io/) — Browser-এ HTML experiment।
+- [JSFiddle](https://jsfiddle.net/) — ছোট HTML/CSS/JavaScript example পরীক্ষা।
+- Browser Developer Tools — Element inspect, DOM structure এবং accessibility পরীক্ষা।
+
+## Learning Resources
+
+### Official Documentation
+
+1. [MDN — HTML Documentation](https://developer.mozilla.org/en-US/docs/Web/HTML)
+2. [MDN — Learn HTML / Structuring Content](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)
+3. [MDN — Basic HTML Syntax](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax)
+4. [MDN — HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements)
+5. [MDN — HTML Attributes Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes)
+6. [MDN — HTML Forms](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms)
+7. [WHATWG — HTML Living Standard](https://html.spec.whatwg.org/multipage/)
+8. [W3C — HTML](https://www.w3.org/html/)
+
+### Validation & Compatibility
+
+1. [Nu Html Checker](https://validator.w3.org/nu/) — HTML markup validate করার জন্য।
+2. [Can I Use](https://caniuse.com/) — Web feature-এর browser support পরীক্ষা।
+3. [W3C WAI Tutorials](https://www.w3.org/WAI/tutorials/) — Accessible web content শেখার জন্য।
+
+### Interactive Practice
+
+1. [freeCodeCamp — Responsive Web Design](https://www.freecodecamp.org/learn/2022/responsive-web-design/) — HTML ও CSS practice।
+2. [MDN — Structuring Content Challenges](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content) — HTML concepts ও exercises।
+3. [CodePen](https://codepen.io/) — ছোট HTML experiment ও output share।
+
+## Practice Projects
+
+1. **Personal Profile Page:** Heading, paragraph, image, link ও list ব্যবহার করো।
+2. **Article Page:** Article, section, heading, paragraph, time ও semantic elements ব্যবহার করো।
+3. **Recipe Page:** Ordered list, unordered list, image ও description তৈরি করো।
+4. **Product Details Page:** Product image, details, price ও specification সাজাও।
+5. **Student Result Table:** Table, caption, thead, tbody, th ও td ব্যবহার করো।
+6. **Registration Form:** Label, input, select, textarea, required ও validation attributes ব্যবহার করো।
+7. **Media Page:** Audio, video, source ও track element ব্যবহার করো।
+8. **Multi-page Website:** Home, About, Services ও Contact page একে অপরের সাথে link করো।
+9. **Accessible Portfolio:** Semantic HTML, meaningful alt text, keyboard navigation ও accessible form তৈরি করো।
+
+## Important Notes
+
+- HTML-এর পূর্ণরূপ **HyperText Markup Language**।
+- HTML একটি Markup Language; এটি Programming Language নয়।
+- HTML page-এর structure ও meaning নির্ধারণ করে; CSS presentation এবং JavaScript behavior নিয়ন্ত্রণ করে।
+- HTML file সাধারণত `.html` extension দিয়ে save করা হয়।
+- HTML tag এবং HTML element একই জিনিস নয়: tag হলো markup syntax-এর অংশ, আর element হলো সম্পূর্ণ structure।
+- Void elements-এর closing tag থাকে না; যেমন `img`, `br`, `input`।
+- Semantic HTML, meaningful page title, correct heading order এবং image-এর উপযুক্ত alt text ব্যবহার করো।
+- Password, API key বা secret তথ্য HTML source code বা comment-এ রেখো না।
+- নতুন feature ব্যবহার করার আগে browser compatibility এবং accessibility পরীক্ষা করো।
+- HTML-এর বর্তমান standard হলো WHATWG HTML Living Standard; শুধু “HTML5” version-এ আটকে থেকো না।
+
+## Related Learning Repository
+
+- [Learning-CSS](https://github.com/ihasan2008/Learning-CSS) — HTML-এর পর CSS শেখার জন্য।
 
 ## 📌 Learning Progress
 
