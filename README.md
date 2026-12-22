@@ -441,18 +441,18 @@ Attributes provide additional information or configure the behavior of HTML elem
 
 ## 6.2 HTML Content Types
 
-* [ ] **6.2.1** Text Content
-* [ ] **6.2.2** Image Content
-* [ ] **6.2.3** Link Content
-* [ ] **6.2.4** List Content
-* [ ] **6.2.5** Table Content
-* [ ] **6.2.6** Form Content
-* [ ] **6.2.7** Media Content (Audio / Video)
-* [ ] **6.2.8** Semantic Content
-* [ ] **6.2.9** Preformatted Content
-* [ ] **6.2.10** Code Content
-* [ ] **6.2.11** Quote Content
-* [ ] **6.2.12** Inline Content
+* [x] **6.2.1** Text Content
+* [x] **6.2.2** Image Content
+* [x] **6.2.3** Link Content
+* [x] **6.2.4** List Content
+* [x] **6.2.5** Table Content
+* [x] **6.2.6** Form Content
+* [x] **6.2.7** Media Content (Audio / Video)
+* [x] **6.2.8** Semantic Content
+* [x] **6.2.9** Preformatted Content
+* [x] **6.2.10** Code Content
+* [x] **6.2.11** Quote Content
+* [x] **6.2.12** Inline Content
 
 ## 6.3 HTML Content Structure
 
@@ -466,12 +466,12 @@ Attributes provide additional information or configure the behavior of HTML elem
 
 # 7. HTML Comments
 
-* [ ] **7.1** HTML Comment কী?
-* [ ] **7.2** HTML Comment Syntax
-* [ ] **7.3** Single Line Comment
-* [ ] **7.4** Multi Line Comment
-* [ ] **7.5** HTML Comment কীভাবে কাজ করে?
-* [ ] **7.6** Comment ব্যবহার কোথায় হয়?
+* [x] **7.1** HTML Comment কী?
+* [x] **7.2** HTML Comment Syntax
+* [x] **7.3** Single Line Comment
+* [x] **7.4** Multi Line Comment
+* [x] **7.5** HTML Comment কীভাবে কাজ করে?
+* [x] **7.6** Comment ব্যবহার কোথায় হয়?
 
 ### Comment Syntax
 
@@ -494,19 +494,19 @@ Attributes provide additional information or configure the behavior of HTML elem
 
 # 8. Advanced HTML
 
-* [ ] Semantic HTML in depth
-* [ ] Accessible HTML
-* [ ] Advanced Forms and Validation
-* [ ] Responsive Images
-* [ ] Audio and Video
-* [ ] SVG and Canvas
-* [ ] Iframes and Embedded Content
-* [ ] SEO-friendly HTML
-* [ ] HTML Best Practices
-* [ ] HTML Performance
-* [ ] HTML Security Basics
-* [ ] HTML with CSS
-* [ ] HTML with JavaScript
+* [x] Semantic HTML in depth
+* [x] Accessible HTML
+* [x] Advanced Forms and Validation
+* [x] Responsive Images
+* [x] Audio and Video
+* [x] SVG and Canvas
+* [x] Iframes and Embedded Content
+* [x] SEO-friendly HTML
+* [x] HTML Best Practices
+* [x] HTML Performance
+* [x] HTML Security Basics
+* [x] HTML with CSS
+* [x] HTML with JavaScript
 * [x] HTML Web Projects
 
 ---
