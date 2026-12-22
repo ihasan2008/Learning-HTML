@@ -129,6 +129,145 @@ Advanced HTML শেখার পর নিচের বিষয়গুলো
 
 ---
 
+## Practical Advanced HTML Examples
+
+এই section-এ কয়েকটি গুরুত্বপূর্ণ advanced concept-এর ব্যবহারিক code দেওয়া হলো। কিছু feature HTML element দিয়ে তৈরি হলেও সেগুলো চালাতে JavaScript, CSS, browser permission অথবা external service প্রয়োজন হতে পারে।
+
+### Responsive Images
+
+~~~html
+<picture>
+  <source media="(min-width: 800px)" srcset="images/large.webp">
+  <source media="(min-width: 400px)" srcset="images/medium.webp">
+  <img src="images/small.webp" alt="A mountain landscape">
+</picture>
+~~~
+
+Browser উপযুক্ত source বেছে নিতে পারে। `img`-এর fallback source এবং meaningful `alt` text রাখা জরুরি।
+
+### Form Validation
+
+~~~html
+<form action="/register" method="post">
+  <label for="email">Email address</label>
+  <input
+    id="email"
+    name="email"
+    type="email"
+    autocomplete="email"
+    required
+  >
+  <button type="submit">Register</button>
+</form>
+~~~
+
+`type="email"` এবং `required` browser-এর built-in validation চালু করে। তবে client-side validation নিরাপত্তার বিকল্প নয়; server-এও input validate করতে হয়।
+
+### Audio and Video
+
+~~~html
+<video controls width="640" poster="images/video-cover.jpg">
+  <source src="media/lesson.mp4" type="video/mp4">
+  <track
+    src="media/lesson-en.vtt"
+    kind="captions"
+    srclang="en"
+    label="English"
+  >
+  Your browser does not support the video element.
+</video>
+~~~
+
+ভিডিওর জন্য caption এবং প্রয়োজনে transcript দাও। Autoplay এড়িয়ে চলো, বিশেষ করে sound-সহ autoplay ব্যবহারকারীর অভিজ্ঞতা নষ্ট করতে পারে।
+
+### Iframe-এর নিরাপদ ব্যবহার
+
+~~~html
+<iframe
+  src="https://example.com/embed"
+  title="Embedded example"
+  loading="lazy"
+  sandbox
+  referrerpolicy="strict-origin-when-cross-origin">
+</iframe>
+~~~
+
+- `title` embedded content-এর উদ্দেশ্য বোঝায়।
+- `loading="lazy"` off-screen content পরে load করতে সাহায্য করতে পারে।
+- `sandbox` embedded document-এর ক্ষমতা সীমিত করে। প্রয়োজন ছাড়া permission যোগ কোরো না।
+- কেবল বিশ্বাসযোগ্য source embed করো এবং provider-এর security নির্দেশনা অনুসরণ করো।
+
+### SVG এবং Canvas
+
+~~~html
+<svg viewBox="0 0 100 100" role="img" aria-labelledby="circle-title">
+  <title id="circle-title">Blue circle</title>
+  <circle cx="50" cy="50" r="35" fill="blue">
+  </circle>
+</svg>
+
+<canvas id="drawing" width="200" height="100">
+  A simple drawing area.
+</canvas>
+~~~
+
+SVG নিজেই vector graphics markup। Canvas-এর ভিতরে drawing করতে JavaScript Canvas API ব্যবহার করতে হয়; canvas-এর fallback text-ও দাও।
+
+### Web Storage
+
+~~~javascript
+localStorage.setItem("theme", "dark");
+const savedTheme = localStorage.getItem("theme");
+
+sessionStorage.setItem("formStep", "2");
+~~~
+
+`localStorage` browser session-এর পরেও data রাখতে পারে; `sessionStorage` সাধারণত tab session পর্যন্ত থাকে। Sensitive data, password বা authentication secret Web Storage-এ রাখা উচিত নয়। Storage user-এর browser-এ থাকে এবং user তা clear করতে পারেন।
+
+### Accessibility Checklist
+
+- Semantic landmark যেমন `header`, `nav`, `main`, `footer` ব্যবহার করো।
+- সব interactive control keyboard দিয়ে ব্যবহার করা যায় কি না পরীক্ষা করো।
+- Form control-এর সাথে visible label যুক্ত করো।
+- Image-এর অর্থপূর্ণ alternative text দাও।
+- Video-তে captions এবং প্রয়োজন হলে transcript দাও।
+- Native HTML control কাজ করলে অকারণে custom ARIA widget বানিও না।
+
+### SEO and Metadata Example
+
+~~~html
+<head>
+  <title>Learning HTML — Beginner Guide</title>
+  <meta
+    name="description"
+    content="Learn HTML structure, elements, forms, and semantic markup."
+  >
+</head>
+~~~
+
+প্রতিটি page-এর জন্য আলাদা ও বর্ণনামূলক title এবং page-এর সাথে সম্পর্কিত description লেখো। Metadata search ranking নিশ্চিত করে না; এটি page সম্পর্কে পরিষ্কার তথ্য দিতে সাহায্য করে।
+
+### Performance and Security Basics
+
+1. প্রয়োজন অনুযায়ী image dimension নির্ধারণ করো এবং উপযুক্ত modern image format ব্যবহার করো।
+2. নিচের দিকে থাকা image-এর জন্য `loading="lazy"` বিবেচনা করো; page-এর গুরুত্বপূর্ণ প্রথম image অকারণে lazy-load কোরো না।
+3. Third-party script ও embed সীমিত রাখো।
+4. User input-কে বিশ্বাস কোরো না; backend-এ validate ও sanitize করো।
+5. HTTPS ব্যবহার করো এবং sensitive data URL বা HTML comment-এ রেখো না।
+6. External link-এ নতুন tab খোলার প্রয়োজন থাকলে নিরাপদ `rel` value ও উপযুক্ত UX বিবেচনা করো।
+
+## Advanced HTML Practice Project
+
+একটি Accessible Portfolio Page তৈরি করো। এতে থাকবে:
+
+- Semantic header, nav, main, section, article এবং footer।
+- Responsive image এবং descriptive alt text।
+- Contact form with labels and built-in validation।
+- একটি video বা audio element with captions/transcript।
+- Page title ও meta description।
+- Keyboard navigation ও HTML validation test।
+
+
 ## সারসংক্ষেপ
 
 Advanced HTML হলো HTML-এর আধুনিক ও উন্নত অংশ, যেখানে Semantic HTML, Entity, Emoji, Character Encoding, Iframe, Canvas, SVG, Drag & Drop, Geolocation, Web Storage, Accessibility, SEO এবং অন্যান্য গুরুত্বপূর্ণ বিষয় শেখানো হয়। এগুলো শেখার মাধ্যমে আরও Professional, Modern এবং User-Friendly Website তৈরি করা সম্ভব হয়। এরপর CSS এবং JavaScript শেখার মাধ্যমে পূর্ণাঙ্গ Frontend Development শুরু করা যায়।
