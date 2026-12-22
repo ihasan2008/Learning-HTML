@@ -1,4 +1,4 @@
-# HTML Attributes
+Topic 05 — HTML Attributes
 
 HTML Attribute হলো এমন একটি বৈশিষ্ট্য (Property), যা **HTML Element-এর অতিরিক্ত তথ্য (Additional Information)** প্রদান করে। Attribute ব্যবহার করে কোনো Element-এর আচরণ (Behavior), বৈশিষ্ট্য (Property), চেহারা (Appearance) অথবা কার্যপ্রণালী (Functionality) নিয়ন্ত্রণ করা যায়।
 
@@ -5450,3 +5450,12 @@ Browser প্রতিটি Misc Attribute বিশ্লেষণ করে 
 ### সারসংক্ষেপ
 
 Misc Attributes হলো HTML-এর অতিরিক্ত (Miscellaneous) Attribute, যা বিভিন্ন HTML Element-এর আচরণ, Accessibility, Keyboard Shortcut, Spell Checking, Translation, Focus এবং Form-এর সাথে সংযোগ নিয়ন্ত্রণ করে। এই অধ্যায়ে **৬টি Misc Attribute** আলোচনা করা হয়েছে—`accesskey`, `spellcheck`, `translate`, `contextmenu`, `autofocus` এবং `form`। এগুলোর সঠিক ব্যবহার Website-কে আরও কার্যকর, ব্যবহারকারী-বান্ধব এবং Professional করে তোলে। আধুনিক HTML Development-এ Misc Attributes সম্পর্কে পরিষ্কার ধারণা থাকা অত্যন্ত গুরুত্বপূর্ণ।
+
+---
+
+## References
+
+- [MDN — HTML Attributes Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes)
+- [MDN — Global Attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes)
+- [MDN — <input> Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input)
+- [WHATWG — HTML Attributes](https://html.spec.whatwg.org/multipage/)
