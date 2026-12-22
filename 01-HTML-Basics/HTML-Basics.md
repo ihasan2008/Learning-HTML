@@ -1,4 +1,4 @@
-# > 1. What is HTML?
+Topic 01 — HTML Basics
 
 HTML (HyperText Markup Language) হলো একটি **Markup Language**, যা ওয়েব পেজ (Web Page) তৈরির জন্য ব্যবহৃত হয়। এটি কোনো Programming Language নয়; বরং এটি বিভিন্ন **Tag (ট্যাগ)** ব্যবহার করে একটি ওয়েব পেজের কাঠামো (Structure) তৈরি করে।
 
@@ -85,7 +85,7 @@ HTML হলো Web Development-এর সবচেয়ে গুরুত্�
 
 
 
-# > 2. HyperText কী?
+## 2. HyperText কী?
 
 HyperText হলো এমন একটি Text বা Document, যার মধ্যে **Hyperlink (লিংক)** থাকে। এই লিংকের মাধ্যমে একটি Document থেকে অন্য একটি Document, Web Page, Website বা নির্দিষ্ট কোনো অংশে খুব সহজেই যাওয়া যায়।
 
@@ -176,7 +176,7 @@ HyperText হলো এমন একটি Text, যার মধ্যে Link 
 
 
 
-# > 3. Markup Language কী?
+## 3. Markup Language কী?
 
 Markup Language হলো এমন একটি **Language**, যা **Tag (ট্যাগ)** ব্যবহার করে কোনো Document-এর **Structure (কাঠামো)**, **Meaning (অর্থ)** এবং **Content-এর বিন্যাস** নির্ধারণ করে। এটি কনটেন্ট কীভাবে সাজানো থাকবে এবং কোন অংশের কী ভূমিকা, তা Browser বা অন্য সফটওয়্যারকে বুঝতে সাহায্য করে।
 
@@ -280,7 +280,7 @@ Markup Language হলো এমন একটি ভাষা, যা Tag ব্
 
 
 
-# > 4. HTML এর কাজ কী?
+## 4. HTML এর কাজ কী?
 
 HTML-এর প্রধান কাজ হলো **Web Page-এর Structure (কাঠামো) তৈরি করা**। এটি বিভিন্ন **Tag (ট্যাগ)** ব্যবহার করে Browser-কে জানায় কোন অংশটি Heading, কোনটি Paragraph, কোনটি Image, কোনটি Link, কোনটি Table বা Form।
 
@@ -469,7 +469,7 @@ HTML-এর মূল কাজ হলো একটি Web Page-এর **Structu
 
 
 
-# > 5. HTML Versions
+## 5. HTML Versions
 
 HTML Versions বলতে HTML-এর বিভিন্ন **সংস্করণ (Version)** বোঝায়। Web Technology-এর উন্নয়নের সাথে সাথে HTML-এ নতুন নতুন Feature, Tag এবং API যুক্ত হয়েছে। তাই সময়ের প্রয়োজন অনুযায়ী HTML-এর একাধিক Version প্রকাশ করা হয়েছে।
 
@@ -634,7 +634,7 @@ HTML-এর শুরু হয় **HTML 1.0** দিয়ে এবং ধা
 
 
 
-# > 6. HTML File Extension
+## 6. HTML File Extension
 
 HTML File Extension হলো একটি HTML ফাইলের **শেষ অংশ (Suffix)**, যা অপারেটিং সিস্টেম এবং Web Browser-কে জানায় যে এটি একটি HTML Document। File Extension দেখে Browser বুঝতে পারে কীভাবে ফাইলটি খুলতে এবং প্রদর্শন করতে হবে।
 
@@ -812,7 +812,7 @@ HTML File Extension হলো HTML Document-এর পরিচয় বহন�
 
 
 
-# > 7. HTML Editor
+## 7. HTML Editor
 
 HTML Editor হলো এমন একটি **Software** বা **Application**, যার মাধ্যমে HTML Code লেখা, সম্পাদনা (Edit), সংরক্ষণ (Save) এবং পরিচালনা (Manage) করা যায়।
 
@@ -1040,7 +1040,7 @@ HTML Editor হলো এমন একটি সফটওয়্যার, য
 
 
 
-# > 8. HTML Browser
+## 8. HTML Browser
 
 HTML Browser হলো এমন একটি **Software Application**, যা HTML File পড়ে (Read), বুঝে (Parse) এবং সেটিকে একটি সুন্দর **Web Page** হিসেবে ব্যবহারকারীর সামনে প্রদর্শন (Render) করে।
 
@@ -1251,7 +1251,7 @@ HTML Browser হলো এমন একটি সফটওয়্যার, �
 
 
 
-# > 9. HTML কীভাবে কাজ করে?
+## 9. HTML কীভাবে কাজ করে?
 
 HTML কীভাবে কাজ করে তা বোঝার জন্য প্রথমে জানতে হবে যে **HTML নিজে কোনো Program চালায় না**। HTML-এর কাজ হলো একটি Web Page-এর **Structure (কাঠামো)** তৈরি করা এবং Browser-কে জানানো কোন অংশটি কী ধরনের Content।
 
@@ -1511,7 +1511,7 @@ HTML একটি Web Page-এর ভিত্তি তৈরি করে। �
 
 
 
-# > 10. Website তৈরিতে HTML এর ভূমিকা
+## 10. Website তৈরিতে HTML এর ভূমিকা
 
 HTML (HyperText Markup Language) হলো প্রতিটি Website-এর **ভিত্তি (Foundation)**। একটি Website তৈরির প্রথম ধাপ হলো HTML ব্যবহার করে তার **Structure (কাঠামো)** তৈরি করা। HTML ছাড়া কোনো Web Page-এর মূল গঠন তৈরি করা সম্ভব নয়।
 
@@ -1730,7 +1730,7 @@ HTML হলো প্রতিটি Website-এর ভিত্তি। এট
 
 
 
-# > 11. History of HTML
+## 11. History of HTML
 
 HTML (HyperText Markup Language)-এর ইতিহাস শুরু হয় **১৯৮৯ সালে**, যখন **Tim Berners-Lee** বিশ্বব্যাপী তথ্য সহজে আদান-প্রদানের জন্য একটি নতুন পদ্ধতির ধারণা দেন। তিনি এমন একটি ব্যবস্থা তৈরি করতে চেয়েছিলেন, যেখানে বিশ্বের যেকোনো স্থান থেকে মানুষ সহজে তথ্য পড়তে, শেয়ার করতে এবং একে অপরের সাথে সংযুক্ত হতে পারে।
 
@@ -1917,7 +1917,7 @@ HTML-এর ইতিহাস শুরু হয় ১৯৮৯ সালে 
 
 
 
-# > 12. Frontend এর 3টি প্রধান প্রযুক্তি
+## 12. Frontend এর 3টি প্রধান প্রযুক্তি
 
 Frontend Development-এর ৩টি প্রধান প্রযুক্তি হলো—
 
@@ -2164,7 +2164,7 @@ Frontend Development-এর তিনটি প্রধান প্রযু�
 
 
 
-# > 13. HTML শেখার আগে যা জানা দরকার
+## 13. HTML শেখার আগে যা জানা দরকার
 
 HTML শেখা শুরু করার আগে কিছু মৌলিক বিষয় সম্পর্কে ধারণা থাকলে শেখার গতি বাড়ে এবং Web Development সহজে বোঝা যায়। তবে একটি গুরুত্বপূর্ণ বিষয় হলো—**HTML শেখার জন্য আগে Programming Language জানা বাধ্যতামূলক নয়।** HTML একেবারে শুরু থেকে শেখা যায়।
 
@@ -2392,7 +2392,7 @@ HTML শেখার আগে Programming জানা জরুরি নয�
 
 
 
-# > 14. Static vs Dynamic Website
+## 14. Static vs Dynamic Website
 
 Website-কে সাধারণত দুটি প্রধান ভাগে ভাগ করা হয়—
 
@@ -2650,7 +2650,7 @@ Static Website হলো এমন Website যেখানে Content আগে 
 
 
 
-# > 15. HTML, CSS & JavaScript Relationship
+## 15. HTML, CSS & JavaScript Relationship
 
 HTML, CSS এবং JavaScript হলো Web Development-এর তিনটি মৌলিক প্রযুক্তি। এই তিনটি প্রযুক্তি একসাথে কাজ করে একটি সম্পূর্ণ, সুন্দর এবং ইন্টারেক্টিভ (Interactive) Website তৈরি করে।
 
@@ -2887,7 +2887,7 @@ HTML, CSS এবং JavaScript একে অপরের পরিপূরক �
 
 
 
-# > 16. Frontend vs Backend
+## 16. Frontend vs Backend
 
 Web Development মূলত দুটি প্রধান অংশে বিভক্ত—
 
@@ -3191,7 +3191,7 @@ Frontend হলো Website-এর দৃশ্যমান অংশ, যা ব
 
 
 
-# > 17. Server & Database
+## 17. Server & Database
 
 Server এবং Database হলো আধুনিক Web Development-এর দুটি অত্যন্ত গুরুত্বপূর্ণ অংশ। একটি Website বা Web Application শুধু HTML, CSS এবং JavaScript দিয়ে সম্পূর্ণ হয় না। ব্যবহারকারীর তথ্য সংরক্ষণ, Login System, Online Shopping, Payment, Message এবং অন্যান্য Dynamic Feature পরিচালনা করার জন্য Server এবং Database প্রয়োজন।
 
@@ -3518,7 +3518,7 @@ Server হলো এমন একটি ব্যবস্থা, যা Browser
 
 
 
-# > 18. Next Learning Steps
+## 18. Next Learning Steps
 
 HTML Basics সম্পন্ন করার পর পরবর্তী ধাপ হলো HTML-এর ব্যবহারিক (Practical) বিষয়গুলো শেখা। এখন পর্যন্ত আপনি HTML কী, কেন ব্যবহার করা হয়, কীভাবে কাজ করে এবং Web Development-এ এর ভূমিকা সম্পর্কে জেনেছেন। এবার HTML দিয়ে বাস্তবে Web Page তৈরি করার জন্য প্রয়োজনীয় বিষয়গুলো শেখার সময়।
 
@@ -3818,3 +3818,12 @@ HTML শেখার শেষে আপনার সক্ষম হওয়�
 ## সারসংক্ষেপ
 
 HTML Basics শেষ করার পর HTML-এর ব্যবহারিক বিষয়গুলো ধাপে ধাপে শেখা উচিত। প্রথমে Document Structure, তারপর Elements, Tags, Attributes, Text, Links, Images, Lists, Tables, Forms, Semantic HTML এবং Multimedia শিখে নিয়মিত Project তৈরি করলে HTML-এর উপর শক্ত ভিত্তি তৈরি হবে। এরপর CSS, JavaScript এবং Frontend Development শেখা অনেক সহজ হয়ে যাবে।
+
+---
+
+## References
+
+- [MDN — HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
+- [MDN — What is HTML?](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content)
+- [MDN — Basic HTML Syntax](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax)
+- [WHATWG — HTML Standard](https://html.spec.whatwg.org/multipage/)
