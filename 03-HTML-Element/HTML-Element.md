@@ -312,6 +312,93 @@ Display Output
 
 ---
 
+## Tag, Element, Attribute এবং Content-এর সম্পর্ক
+
+এই চারটি শব্দ আলাদা করে বোঝা জরুরি:
+
+~~~html
+<a href="https://developer.mozilla.org/" target="_blank">
+  Read MDN
+</a>
+~~~
+
+- **Tag:** `<a>` এবং `</a>` হলো markup-এর opening ও closing tag।
+- **Element:** opening tag, content এবং closing tag মিলিয়ে সম্পূর্ণ anchor element।
+- **Attribute:** `href` ও `target` element-কে অতিরিক্ত তথ্য দেয়।
+- **Content:** `Read MDN` হলো element-এর ভিতরের text content।
+
+## Proper Nesting কেন জরুরি?
+
+একটি element-এর ভিতরে অন্য element রাখলে সঠিক ক্রমে close করতে হবে।
+
+সঠিক:
+
+~~~html
+<p>This is <strong>important</strong> information.</p>
+~~~
+
+ভুল nesting:
+
+~~~html
+<p>This is <strong>important</p></strong>
+~~~
+
+প্রথমে যে element খোলা হয়েছে, nested structure-এ সাধারণত সেটিই শেষে close হবে। ভুল nesting browser-এর HTML parsing-কে অপ্রত্যাশিত করে তুলতে পারে।
+
+## Void Elements
+
+Void element-এর কোনো child content থাকে না এবং closing tag লেখা হয় না।
+
+কিছু পরিচিত void element:
+
+- `area`
+- `base`
+- `br`
+- `col`
+- `embed`
+- `hr`
+- `img`
+- `input`
+- `link`
+- `meta`
+- `source`
+- `track`
+- `wbr`
+
+উদাহরণ:
+
+~~~html
+<img src="profile.jpg" alt="Profile photograph">
+<input type="email" name="email" required>
+<br>
+~~~
+
+HTML-এ XML-এর মতো `<img />` লেখা যেতে পারে, তবে slash void element-কে বন্ধ করে না; HTML syntax-এ শুধু `<img>` লেখাই প্রচলিত।
+
+## Element থেকে DOM Tree
+
+Browser HTML parse করে DOM (Document Object Model) তৈরি করে। DOM-এ element-গুলো parent, child এবং sibling সম্পর্ক তৈরি করে।
+
+~~~html
+<body>
+  <main>
+    <h1>My Page</h1>
+    <p>Hello <strong>World</strong></p>
+  </main>
+</body>
+~~~
+
+এখানে `body` হলো `main`-এর parent; `h1` এবং `p` হলো `main`-এর child; `h1` ও `p` পরস্পরের sibling; `strong` হলো `p`-এর child।
+
+## Practice Tasks
+
+1. একটি heading ও paragraph তৈরি করে opening tag, closing tag এবং content চিহ্নিত করো।
+2. একটি image এবং email input তৈরি করে ব্যাখ্যা করো কেন এগুলো void element।
+3. `section`-এর ভিতরে `h2` ও `p` রেখে parent-child সম্পর্ক আঁকো।
+4. ভুল nesting-এর উদাহরণ ঠিক করো।
+5. DevTools-এর Elements panel-এ DOM tree inspect করো।
+
+
 ## সারসংক্ষেপ
 
 HTML Element হলো HTML Document-এর মৌলিক নির্মাণ উপাদান। একটি সাধারণ Element Opening Tag, Content এবং Closing Tag নিয়ে গঠিত। কিছু Element Empty (Void) হয় এবং Closing Tag ছাড়াই কাজ করে। আবার অনেক Element-এর ভিতরে অন্য Element থাকতে পারে, যাকে Nested Element বলা হয়। HTML Document-এর প্রতিটি অংশই মূলত বিভিন্ন Element-এর সমন্বয়ে তৈরি হয়, যা Browser পড়ে একটি সম্পূর্ণ Web Page প্রদর্শন করে।
